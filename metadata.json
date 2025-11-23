@@ -1,0 +1,8 @@
+{
+  "name": "GenMorph Studio",
+  "description": "Advanced AI Image Generation and Analysis Studio powered by Gemini 2.5 Flash and Imagen 4. Features reference image morphing, detailed analysis, and prompt engineering tools.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
